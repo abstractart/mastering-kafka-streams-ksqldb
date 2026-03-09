@@ -9,5 +9,5 @@ kafka-console-producer  --bootstrap-server localhost:9092  --property key.separa
 ```
 
 ```
-kafka-console-consumer  --bootstrap-server localhost:9092  --topic users  --property print.timestamp=true  --property print.key=true  --property print.value=true  --from-beginning --property print.partition=true
+kafka-console-consumer  --bootstrap-server localhost:9092  --topic tweets  --property print.timestamp=true  --property print.key=true  --property print.value=true  --from-beginning --property print.partition=true
 ```
