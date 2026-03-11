@@ -1,5 +1,5 @@
 {
-   "namespace":"com.magicalpipelines.model",
+   "namespace":"com.example.model",
    "name":"EntitySentiment",
    "type":"record",
    "fields":[

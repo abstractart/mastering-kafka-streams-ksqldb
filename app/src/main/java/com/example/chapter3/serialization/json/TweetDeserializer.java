@@ -1,9 +1,10 @@
-package com.example.chapter3;
+package com.example.chapter3.serialization.json;
 
 import java.nio.charset.StandardCharsets;
 
 import org.apache.kafka.common.serialization.Deserializer;
 
+import com.example.chapter3.serialization.Tweet;
 import com.google.gson.FieldNamingPolicy;
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
