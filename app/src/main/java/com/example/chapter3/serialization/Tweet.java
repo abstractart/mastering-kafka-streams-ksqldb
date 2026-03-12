@@ -1,5 +1,7 @@
 package com.example.chapter3.serialization;
 
+import java.util.random.RandomGenerator;
+
 import com.google.gson.annotations.SerializedName;
 
 public class Tweet {
@@ -43,7 +45,7 @@ public class Tweet {
   }
 
   public Boolean isRetweet() {
-    return this.retweet;
+    return RandomGenerator.getDefault().nextBoolean();
   }
 
   public Boolean getRetweet() {
